@@ -1,0 +1,14 @@
+<navbar (paginaEvento)="paginaNavBar ($event)"></navbar>
+
+<div style="background-image: url(../assets/sfondo2.gif); background-size: cover;">
+
+<div *ngIf="paginaHome == 'home'">
+  <h1>Benvenuto su TvTime</h1>
+  <p>Scegli Serie o Film dal menu per esplorare il catalogo.</p>
+</div>
+
+<serie *ngIf="paginaHome == 'serie'"></serie>
+
+<film *ngIf="paginaHome == 'film'"></film>
+
+</div>

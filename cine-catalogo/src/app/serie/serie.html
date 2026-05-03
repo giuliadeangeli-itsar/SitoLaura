@@ -1,0 +1,23 @@
+<div class="container mt-5">
+  <h2 class="mb-4">Serie TV</h2>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let serie of Serie; let i = index">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">{{ serie.titolo }}</h5>
+          <p class="card-text text-muted"><small>{{ serie.genere }}</small></p>
+          <p class="card-text"><strong>Durata:</strong> {{ serie.durata }}</p>
+          <p class="card-text"><strong>Anno:</strong> {{ serie.anno }}</p>
+          <p class="card-text"><strong>Regista:</strong> {{ serie.regista }}</p>
+          <p class="card-text"><strong>Dove guardarlo:</strong> {{ serie.doveGuardarlo }}</p>
+          <p class="card-text"><strong>Status:</strong> <span [class]="serie.conclusa ? 'badge bg-success' : 'badge bg-primary'">{{ serie.conclusa ? 'Conclusa' : 'In corso' }}</span></p>
+          <p class="card-text"><strong>Visto:</strong> <span [class]="serie.visto ? 'badge bg-success' : 'badge bg-secondary'">{{ serie.visto ? 'Sì' : 'No' }}</span></p>
+          <p class="card-text mt-3" style="font-size: 0.9em; line-height: 1.5;">{{ serie.trama }}</p>
+          <p class="card-text"><strong>Cast:</strong></p>
+          <p class="card-text"><small>{{ serie.cast.join(', ') }}</small></p>
+          <p class="card-text"><strong>Commenti:</strong> {{ serie.commenti }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

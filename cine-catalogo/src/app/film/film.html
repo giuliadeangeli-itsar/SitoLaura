@@ -1,0 +1,22 @@
+<div class="container mt-5">
+  <h2 class="mb-4">Film</h2>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let film of Film; let i = index">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">{{ film.titolo }}</h5>
+          <p class="card-text text-muted"><small>{{ film.genere }}</small></p>
+          <p class="card-text"><strong>Durata:</strong> {{ film.durata }}</p>
+          <p class="card-text"><strong>Data:</strong> {{ film.anno }}</p>
+          <p class="card-text"><strong>Regista:</strong> {{ film.regista }}</p>
+          <p class="card-text"><strong>Dove guardarlo:</strong> {{ film.doveGuardarlo }}</p>
+          <p class="card-text"><strong>Visto:</strong> <span [class]="film.visto ? 'badge bg-success' : 'badge bg-secondary'">{{ film.visto ? 'Sì' : 'No' }}</span></p>
+          <p class="card-text mt-3" style="font-size: 0.9em; line-height: 1.5;">{{ film.trama }}</p>
+          <p class="card-text"><strong>Cast:</strong></p>
+          <p class="card-text"><small>{{ film.cast.join(', ') }}</small></p>
+          <p class="card-text"><strong>Commenti:</strong> {{ film.commenti }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
